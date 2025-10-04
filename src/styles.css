@@ -1,0 +1,182 @@
+/* Global styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+  background: #f5f5f5;
+  color: #111;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+:root {
+  --primary: #002765;
+  --muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  color: #111;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* News grid */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 20px 16px;
+}
+
+.news-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: transform 0.18s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+}
+
+.news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.news-card .body {
+  padding: 12px;
+}
+
+.news-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* Footer */
+/* .footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 18px 8px;
+} */
+ /* Footer Base */
+ .footer {
+  background: #000;
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.footer-logo img {
+  height: 150px;
+}
+
+.footer-section h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #444;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 6px 0;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #bbb;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: red;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 20px;
+}
+
+.social-icons a {
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: red;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #444;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* ===== Footer logo circle ===== */
+.footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 18px 0;
+}
+
+.footer-logo__mask {
+  width: 140px;             /* adjust size */
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+  background: #fff;         /* white background, no red */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo__img {
+  width: 120%;              /* zoom in */
+  height: 120%;
+  object-fit: contain;       /* still keeps the full logo proportions */
+  object-position: center;
+  background: #fff;
+  display: block;
+}
+
+
+
+/* Optional: a bit larger on big screens */
+@media (min-width: 1024px) {
+  .footer-logo__mask { width: 160px; height: 160px; }
+}
+

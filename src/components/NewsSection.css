@@ -1,0 +1,139 @@
+.news-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    margin: auto;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+  }
+  
+  /* Left Section */
+  .big-news {
+    flex: 3;
+    min-width: 300px;
+  }
+  
+  .big-news h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d32f2f;
+    margin-bottom: 10px;
+  }
+  
+  .big-news ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .big-news ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 1rem;
+    cursor: pointer;
+    line-height: 1.4;
+  }
+  
+  .big-news ul li:hover {
+    color: #d32f2f;
+  }
+  
+  .news-cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 55px;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background: #eef3ff;
+    flex: 1 1 calc(33.33% - 10px);
+    min-width: 250px;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card:hover {
+    transform: scale(1.02);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+  }
+  
+  .card p {
+    padding: 10px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    flex-grow: 1;
+  }
+  
+  /* Right Section */
+  .live-updates {
+    flex: 1;
+    min-width: 280px;
+  }
+  
+  .live-updates h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d32f2f;
+    margin-bottom: 10px;
+  }
+  
+  .live-updates ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .live-updates ul li {
+    border-left: 3px solid #d32f2f;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #fafafa;
+    border-radius: 5px;
+  }
+  
+  .live-updates .time {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #d32f2f;
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .news-container {
+      flex-direction: column;
+    }
+  
+    .news-cards {
+      flex-wrap: wrap;
+    }
+  
+    .card {
+      flex: 1 1 calc(50% - 10px);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .card {
+      flex: 1 1 100%;
+    }
+  
+    .big-news ul li {
+      font-size: 0.9rem;
+    }
+  
+    .card img {
+      height: 150px;
+    }
+  }
+  

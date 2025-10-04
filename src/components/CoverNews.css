@@ -1,0 +1,84 @@
+.news-section {
+    display: flex;
+    gap: 20px;
+    background: #b40000;
+    padding: 15px;
+    border-radius: 12px;
+    color: white;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+  }
+  
+  /* Left side carousel */
+  .carousel {
+    position: relative;
+    flex: 1 1 55%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  .carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .carousel-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 15px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+  }
+  .carousel-overlay .time {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 5px;
+  }
+  .carousel-overlay .title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  .carousel-overlay .desc {
+    font-size: 0.95rem;
+    opacity: 0.9;
+  }
+  
+  /* Right side news */
+  .news-list {
+    flex: 1 1 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    justify-content: center;
+  }
+  .news-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+  .news-item .arrow {
+    color: white;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .news-section {
+      flex-direction: column;
+    }
+    .carousel {
+      height: 250px;
+    }
+    .news-list {
+      gap: 12px;
+    }
+  }
+  

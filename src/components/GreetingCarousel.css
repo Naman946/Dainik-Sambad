@@ -1,0 +1,88 @@
+/* Make the section follow your page width (same as Home max-width = 1100px) */
+.greetings-section {
+    width: 100%;
+    max-width: 1100px;     /* was 800px */
+    margin: 25px auto;
+    padding: 0 10px;
+    text-align: center;
+  }
+  
+  /* Carousel shell fills parent width */
+  .carousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+  }
+  
+  /* Horizontal track of full-width slides */
+  .carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    will-change: transform;
+  }
+  
+  /* Each slide is 100% of the viewport width of the carousel */
+  .carousel-item {
+    flex: 0 0 100%;
+    background: #fff;
+    text-align: center;
+  }
+  
+  /* Fluid image: keep 16:9 without forcing a fixed px height */
+  .carousel-item img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;  /* keeps poster shape on all screens */
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* Title under image */
+  .carousel-item p {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px;
+    margin: 0;
+  }
+  
+  /* Dots */
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    gap: 8px;
+  }
+  
+  .dot {
+    width: 10px;
+    height: 10px;
+    background: #bbb;
+    border-radius: 50%;
+    border: 0;
+    cursor: pointer;
+    padding: 0;
+  }
+  
+  .dot.active {
+    background: #d32f2f;
+  }
+  
+  /* ---------- Mobile tweaks ---------- */
+  @media (max-width: 600px) {
+    .greetings-section {
+      padding: 0 8px;
+    }
+  
+    /* Slightly taller posters on small screens if you want */
+    .carousel-item img {
+      aspect-ratio: 4 / 3; /* optional: looks bigger on phones */
+    }
+  
+    .carousel-item p {
+      font-size: 0.95rem;
+      padding: 8px;
+    }
+  }
+  

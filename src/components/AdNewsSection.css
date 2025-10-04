@@ -1,0 +1,88 @@
+.ad-news-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  margin: auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Ad Sections */
+.ad-section {
+  flex: 0 0 160px; /* fixed width ads */
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.google-ad {
+  background: #f9f9f9;
+  border: 2px dashed #ccc;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  color: #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* News Cards */
+.news-cardsgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 20px;
+  flex: 1;
+}
+
+.card {
+  background: #eef3ff;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+  font-size: 0.95rem;
+  color: #333;
+  flex-grow: 1;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ad-news-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ad-section {
+    flex: none;
+    width: 100%;
+    height: 80px;
+  }
+
+  .news-cardsgrid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .news-cardsgrid {
+    grid-template-columns: 1fr; /* Single column on very small screens */
+  }
+
+  .card img {
+    height: 180px;
+  }
+}
